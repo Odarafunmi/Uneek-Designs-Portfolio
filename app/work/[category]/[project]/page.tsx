@@ -107,7 +107,7 @@ export default async function ProjectPage({
               }`}
             >
               <WorkImage
-                src={project.cover}
+                src={project.localCover ?? project.cover}
                 variant={project.art}
                 label={project.title}
                 priority

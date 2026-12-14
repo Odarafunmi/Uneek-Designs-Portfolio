@@ -5,7 +5,7 @@ export const services: Service[] = [
   {
     slug: "social-media-design",
     name: "Social Media Design",
-    price: "₦180,000",
+    price: "₦350,000",
     cadence: "per month",
     summary:
       "A monthly design retainer for brands that post often and refuse to look like it.",

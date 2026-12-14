@@ -116,6 +116,7 @@ export const projects: Project[] = [
   },
 
   /* ------------------------------------------------------------ Social media */
+
   {
     slug: "christmas-wonderland",
     category: "social-media",
@@ -135,25 +136,49 @@ export const projects: Project[] = [
     ],
     driveUrl: FOLDER + "12hrhq2uH5ynWd_o9Iy_oQnJHQva4VQJJ",
   },
+
   {
-    slug: "church-flyers",
+    slug: "ambidexters",
     category: "social-media",
-    title: "Church Flyers",
-    client: "Church Flyers",
-    tagline: "Weekly announcements that still look designed",
+    title: "Ambidexters",
+    client: "Ambidexters",
+    tagline: "A feed with two hands and one voice",
     description:
-      "A rolling flyer system for weekly services and special Sundays — billboards, A5 handouts and social crops that share one grid, one type hierarchy and one colour language.",
-    year: 2025,
-    deliverables: ["Flyers", "Billboard", "Social crops"],
-    art: "poster",
-    cover: drive("1qYSdvKSLZKNN7okT_CrVkL3kZaElXAhw"),
+      "Always-on social for Ambidexters: quote cards, statics and campaign frames built on a single grid so a month of posting still reads as one brand.",
+    year: 2026,
+    deliverables: ["Quote cards", "Statics", "Campaign frames"],
+    art: "cards",
+    /* the astronaut design from the Ambidexters folder */
+    cover: drive("1gzf_MzrzRIkrCJd7rgu5A3jAkEg8wDtY"),
     gallery: [
-      drive("1H-MU-lrNXzXs36DYE2dgY7DHqbx_1XOk", 1200),
-      drive("10N0Q0fJh3-9iTR2PXRs25g0uQDFukFXi", 1200),
-      drive("1y6qpp6-l-Lwsb_80DYbw8pVfDJdKiNZy", 1200),
+      drive("1gzf_MzrzRIkrCJd7rgu5A3jAkEg8wDtY", 1200),
+      drive("1_quxBVpoG99efwtAOEZVN7eL5JqRIMy5", 1200),
+      drive("1gzf_MzrzRIkrCJd7rgu5A3jAkEg8wDtY", 1200),
     ],
-    driveUrl: FOLDER + "1hZ9atuFfZGB2ink106oqo-0KRRmscQSV",
+    driveUrl: FOLDER + "1P-tCjCTDTnoOAmzGDknkmWI7zBa3ISLb",
   },
+
+  {
+    slug: "impact-city",
+    category: "social-media",
+    title: "Impact City",
+    client: "Impact City",
+    tagline: "A city, posted one frame at a time",
+    description:
+      "Social design for Impact City — positioning statics, monthly frames and event announcements that keep a growing community legible in the feed.",
+    year: 2026,
+    deliverables: ["Positioning posts", "Monthly frames", "Event art"],
+    art: "grid",
+    /* the TV design from the ImpactCity folder */
+    cover: drive("1DwbZOmdkGO_kiD0eH-BVBSikGMDNfRrF"),
+    gallery: [
+      drive("1DwbZOmdkGO_kiD0eH-BVBSikGMDNfRrF", 1200),
+      drive("1BQz11kl65_vi0TB5DiHS54aKzH9UxAlU", 1200),
+      drive("122-rvHnq8puC_aO3dCUer2B0dmpQR3fV", 1200),
+    ],
+    driveUrl: FOLDER + "1bGKoc5-2Fo1g0bKL09sIvfE-JyGn0vdw",
+  },
+
   {
     slug: "fenchurch",
     category: "social-media",
@@ -174,6 +199,7 @@ export const projects: Project[] = [
     driveUrl: FOLDER + "1ayKPTYYpevby7L-1ne6ZqYrYFsxy6s--",
     featured: true,
   },
+
   {
     slug: "metricore-ai",
     category: "social-media",
@@ -191,6 +217,7 @@ export const projects: Project[] = [
     ],
     driveUrl: FOLDER + "1rfxyiY1QBJ9L5YN35efk9yugV4kypE-w",
   },
+
   {
     slug: "oister",
     category: "social-media",
@@ -210,6 +237,7 @@ export const projects: Project[] = [
     ],
     driveUrl: FOLDER + "199rxWQNXKVU9ORNxYwgm3fOtKfYTALNE",
   },
+
   {
     slug: "uneek-social",
     category: "social-media",
@@ -229,6 +257,27 @@ export const projects: Project[] = [
     ],
     driveUrl: FOLDER + "1t9mo1dTPV6F69W7agxffO9olJdxVNlex",
   },
+
+  {
+    slug: "church-flyers",
+    category: "social-media",
+    title: "Church Flyers",
+    client: "Church Flyers",
+    tagline: "Weekly announcements that still look designed",
+    description:
+      "A rolling flyer system for weekly services and special Sundays — billboards, A5 handouts and social crops that share one grid, one type hierarchy and one colour language.",
+    year: 2025,
+    deliverables: ["Flyers", "Billboard", "Social crops"],
+    art: "poster",
+    cover: drive("1qYSdvKSLZKNN7okT_CrVkL3kZaElXAhw"),
+    gallery: [
+      drive("1H-MU-lrNXzXs36DYE2dgY7DHqbx_1XOk", 1200),
+      drive("10N0Q0fJh3-9iTR2PXRs25g0uQDFukFXi", 1200),
+      drive("1y6qpp6-l-Lwsb_80DYbw8pVfDJdKiNZy", 1200),
+    ],
+    driveUrl: FOLDER + "1hZ9atuFfZGB2ink106oqo-0KRRmscQSV",
+  },
+
 
   /* --------------------------------------------------------- Product adverts */
   {
@@ -394,6 +443,37 @@ export const projects: Project[] = [
     driveUrl: FOLDER_PRINT,
   },
   {
+    slug: "royal-packages",
+    category: "print",
+    title: "Royal Packages",
+    client: "Royal Packages",
+    tagline: "Packaging that earns the shelf",
+    description:
+      "Packaging artwork for Royal Packages — structure, print specification and the finished mockup, designed to be read from two metres away.",
+    year: 2025,
+    deliverables: ["Packaging art", "Print spec"],
+    art: "boxes",
+    cover: drive("1GPQZM9J8Nx-bJDOSzh2zz-Rhp6tvEFZI"),
+    driveUrl: FOLDER + "1u1BFK1zmtaCUHTsWBB2bCE2sZ7sOCq4F",
+  },
+
+  {
+    slug: "sales-flyer",
+    category: "print",
+    title: "Sales Flyer",
+    client: "Sales Flyer",
+    tagline: "Offers people actually stop for",
+    description:
+      "Sale-season print: flyers built around one loud number, a clear offer and a hierarchy that survives being printed small and taped to a wall.",
+    year: 2026,
+    deliverables: ["Flyer layouts", "Offer type", "Print-ready files"],
+    art: "poster",
+    /* the souvenir-services design from the Others folder */
+    cover: drive("1WUX85KHsge7C5X126VZS3xo6b1tiDO74"),
+    driveUrl: FOLDER + "1u1BFK1zmtaCUHTsWBB2bCE2sZ7sOCq4F",
+  },
+
+  {
     slug: "church-flyer-print",
     category: "print",
     title: "Church Flyer — Print",
@@ -410,20 +490,6 @@ export const projects: Project[] = [
       drive("1fEneiVzwNRcTH5KIWn8ADVSKgLgX_10d", 1200),
     ],
     driveUrl: FOLDER_PRINT,
-  },
-  {
-    slug: "royal-packages",
-    category: "print",
-    title: "Royal Packages",
-    client: "Royal Packages",
-    tagline: "Packaging that earns the shelf",
-    description:
-      "Packaging artwork for Royal Packages — structure, print specification and the finished mockup, designed to be read from two metres away.",
-    year: 2025,
-    deliverables: ["Packaging art", "Print spec"],
-    art: "boxes",
-    cover: drive("1GPQZM9J8Nx-bJDOSzh2zz-Rhp6tvEFZI"),
-    driveUrl: FOLDER + "1u1BFK1zmtaCUHTsWBB2bCE2sZ7sOCq4F",
   },
 ];
 

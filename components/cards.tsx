@@ -142,7 +142,7 @@ export function ProjectCard({
       <div className={`relative ${aspect} overflow-hidden bg-surface`}>
         <div className="zoom-img relative h-full w-full p-2">
           <WorkImage
-            src={project.cover}
+            src={project.localCover ?? project.cover}
             variant={project.art}
             label={project.title}
             seed={index}

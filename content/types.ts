@@ -36,6 +36,11 @@ export type Project = {
   art: ArtVariant;
   /** Real cover image — falls back to the generated art when absent. */
   cover?: string;
+  /**
+   * Local cover in `public/work/` (e.g. `/work/ambidexters.png`). Takes priority
+   * over `cover`, so a supplied image can be dropped in without touching Drive.
+   */
+  localCover?: string;
   /** Extra shots shown on the project page. */
   gallery?: string[];
   /** Folder holding the full case on Google Drive. */

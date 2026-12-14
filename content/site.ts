@@ -33,7 +33,7 @@ export const site = {
 export const navLinks = [
   { href: "/", label: "Home" },
   { href: "/work", label: "Work" },
-  { href: "/web", label: "Web" },
+  { href: "/web", label: "Web", note: "Soon" },
   { href: "/blog", label: "Blog" },
   { href: "/services", label: "Services" },
   { href: "/contact", label: "Contact" },
