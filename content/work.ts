@@ -148,9 +148,10 @@ export const projects: Project[] = [
     year: 2026,
     deliverables: ["Quote cards", "Statics", "Campaign frames"],
     art: "cards",
-    cover: drive("1SEqF8Kxd1GPHVoTv1PZ6b5E8oVNMcYzh"),
+    /* the astronaut design from the Ambidexters folder */
+    cover: drive("1gzf_MzrzRIkrCJd7rgu5A3jAkEg8wDtY"),
     gallery: [
-      drive("1SEqF8Kxd1GPHVoTv1PZ6b5E8oVNMcYzh", 1200),
+      drive("1gzf_MzrzRIkrCJd7rgu5A3jAkEg8wDtY", 1200),
       drive("1_quxBVpoG99efwtAOEZVN7eL5JqRIMy5", 1200),
       drive("1gzf_MzrzRIkrCJd7rgu5A3jAkEg8wDtY", 1200),
     ],
@@ -168,9 +169,10 @@ export const projects: Project[] = [
     year: 2026,
     deliverables: ["Positioning posts", "Monthly frames", "Event art"],
     art: "grid",
-    cover: drive("1EmQOjnYT0mntHKzZKS4xOFkhgT4hfpwl"),
+    /* the TV design from the ImpactCity folder */
+    cover: drive("1DwbZOmdkGO_kiD0eH-BVBSikGMDNfRrF"),
     gallery: [
-      drive("1EmQOjnYT0mntHKzZKS4xOFkhgT4hfpwl", 1200),
+      drive("1DwbZOmdkGO_kiD0eH-BVBSikGMDNfRrF", 1200),
       drive("1BQz11kl65_vi0TB5DiHS54aKzH9UxAlU", 1200),
       drive("122-rvHnq8puC_aO3dCUer2B0dmpQR3fV", 1200),
     ],
@@ -466,6 +468,8 @@ export const projects: Project[] = [
     year: 2026,
     deliverables: ["Flyer layouts", "Offer type", "Print-ready files"],
     art: "poster",
+    /* the souvenir-services design from the Others folder */
+    cover: drive("1WUX85KHsge7C5X126VZS3xo6b1tiDO74"),
     driveUrl: FOLDER + "1u1BFK1zmtaCUHTsWBB2bCE2sZ7sOCq4F",
   },
 
