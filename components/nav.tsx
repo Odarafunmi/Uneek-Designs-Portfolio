@@ -83,6 +83,15 @@ export function Nav() {
                     />
                   )}
                   <span className="relative z-10">{link.label}</span>
+                  {"note" in link && link.note && (
+                    <span
+                      className={`relative z-10 ml-1.5 align-middle text-[9px] font-medium uppercase tracking-[0.1em] ${
+                        active ? "text-white/70" : "text-red-ink/80"
+                      }`}
+                    >
+                      {link.note}
+                    </span>
+                  )}
                 </Link>
               );
             })}
@@ -138,8 +147,13 @@ export function Nav() {
                       <span className="display text-[clamp(2rem,11vw,2.75rem)]">
                         {link.label}
                       </span>
-                      <span className="font-hand text-lg text-red">
-                        0{i + 1}
+                      <span className="flex items-baseline gap-3">
+                        {"note" in link && link.note && (
+                          <span className="text-[10px] font-medium uppercase tracking-[0.14em] text-red-ink">
+                            {link.note}
+                          </span>
+                        )}
+                        <span className="font-hand text-lg text-red">0{i + 1}</span>
                       </span>
                     </Link>
                   </motion.div>

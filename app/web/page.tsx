@@ -1,82 +1,93 @@
 import type { Metadata } from "next";
+import Link from "next/link";
+import { ArrowUpRight } from "lucide-react";
 import { PageHeader } from "@/components/ui/page-header";
-import { CtaBand } from "@/components/ui/cta-band";
-import { WebProjectCard } from "@/components/cards";
-import { RevealGroup, Reveal, RevealItem } from "@/components/ui/reveal";
-import { webProjects } from "@/content/work";
+import { Reveal } from "@/components/ui/reveal";
+import { site, waLink } from "@/content/site";
 
 export const metadata: Metadata = {
-  title: "Web",
+  title: "Web — coming soon",
   description:
-    "Websites and interfaces designed and built by Uneek Designs — Next.js, Supabase and a bias for speed on slow connections.",
+    "The web projects page is being rebuilt. Sites and interfaces designed and built by Uneek Designs are on the way.",
+  robots: { index: false, follow: true },
 };
 
-const STACK = ["Next.js", "TypeScript", "Tailwind CSS", "Supabase", "Framer Motion", "Three.js"];
-
+/**
+ * The web portfolio is not published yet. The page stays in the navigation so the
+ * route never dead-ends, but it reads as a deliberate holding page: no project
+ * cards, no dead links, and a way to start a conversation in the meantime.
+ */
 export default function WebPage() {
   return (
     <>
       <PageHeader
-        eyebrow="Coded, not just designed"
+        eyebrow="Coming soon"
         title={
           <>
-            Sites that load fast
+            This page is
             <br />
-            <span className="text-muted">and refuse to look templated.</span>
+            <span className="text-muted">under construction.</span>
           </>
         }
-        copy="A handful of builds where the design and the code came from the same desk. Mobile-first, WhatsApp-friendly, and tested on the kind of connection people actually have."
-        meta={[`${webProjects.length} builds`, "Next.js + Supabase", "Lighthouse 85+ target"]}
+        copy="The web projects are being rebuilt for this site — screenshots, builds and the thinking behind them. It lands soon. Until then, the work below the fold and a message on WhatsApp are the fastest routes."
       />
 
       <section className="section-tight">
         <div className="shell">
-          <RevealGroup className="grid gap-6 md:grid-cols-2">
-            {webProjects.map((project, index) => (
-              <RevealItem key={project.slug}>
-                <WebProjectCard project={project} index={index} />
-              </RevealItem>
-            ))}
-          </RevealGroup>
-        </div>
-      </section>
-
-      <section className="section-tight border-t border-line">
-        <div className="shell grid gap-10 lg:grid-cols-[0.9fr_1.1fr]">
           <Reveal>
-            <p className="eyebrow mb-4">The toolkit</p>
-            <h2 className="h2 max-w-[16ch]">Built with tools I can hand over.</h2>
-            <p className="mt-5 max-w-md text-[14.5px] leading-relaxed text-muted">
-              No proprietary page builders. Every build ships with a repo, a README and a
-              content model you can edit without calling me at midnight.
+            <div className="card relative overflow-hidden p-8 md:p-12">
+              <div
+                className="pointer-events-none absolute inset-0 opacity-70 [background:radial-gradient(70%_100%_at_15%_0%,rgba(238,3,3,0.14),transparent_70%)]"
+                aria-hidden
+              />
+
+              <div className="relative flex flex-col gap-8 md:flex-row md:items-end md:justify-between">
+                <div className="max-w-xl">
+                  <p className="eyebrow">In the workshop</p>
+                  <h2 className="h2 mt-4 max-w-[22ch]">
+                    Websites are still being built. Just not showing here yet.
+                  </h2>
+                  <p className="mt-5 text-[14.5px] leading-relaxed text-muted">
+                    Design and code come from the same desk — mobile-first,
+                    WhatsApp-friendly, tested on the connection people actually have. If
+                    you need a site now, that conversation can start today.
+                  </p>
+                </div>
+
+                <div className="flex flex-wrap items-center gap-3">
+                  <a
+                    href={waLink(
+                      `Hello ${site.owner}, I'd like to talk about a website build.`,
+                    )}
+                    target="_blank"
+                    rel="noreferrer noopener"
+                    className="btn btn-primary"
+                  >
+                    Ask about a build
+                    <ArrowUpRight size={16} />
+                  </a>
+                  <Link href="/work" className="btn btn-outline">
+                    See the design work
+                  </Link>
+                </div>
+              </div>
+            </div>
+          </Reveal>
+
+          <Reveal delay={0.1}>
+            <p className="mt-8 text-center text-[13px] text-muted">
+              Looking for something specific?{" "}
+              <Link
+                href="/contact"
+                className="font-medium text-ink underline decoration-red underline-offset-4"
+              >
+                Say hello
+              </Link>{" "}
+              and I&apos;ll tell you what&apos;s live.
             </p>
           </Reveal>
-          <Reveal delay={0.1}>
-            <div className="flex flex-wrap gap-2">
-              {STACK.map((tech) => (
-                <span key={tech} className="chip h-9 px-3.5 text-[12px]">
-                  {tech}
-                </span>
-              ))}
-            </div>
-            <div className="mt-10 grid gap-5 sm:grid-cols-2">
-              {[
-                { title: "Design + build", copy: "One person, one vision, no handoff loss." },
-                { title: "CMS-ready", copy: "Content modelled for Supabase or a flat file." },
-                { title: "Perf budget", copy: "Images lazy-loaded, 3D deferred, motion reduced." },
-                { title: "Docs included", copy: "Deploy notes and a content guide on handover." },
-              ].map((item) => (
-                <div key={item.title} className="rounded-2xl border border-line p-4">
-                  <p className="text-[13.5px] font-medium">{item.title}</p>
-                  <p className="mt-1 text-[12.5px] leading-relaxed text-muted">{item.copy}</p>
-                </div>
-              ))}
-            </div>
-          </Reveal>
         </div>
       </section>
-
-      <CtaBand />
     </>
   );
 }

@@ -177,6 +177,12 @@ Tokens live at the top of `app/globals.css` and are exposed to Tailwind 4 throug
   behind the head and shoulders — one layer only, because a second blended layer over the
   photo left a visible seam across the top of its box. The face itself is never retouched:
   no reshaping, no re-lighting of features, no cropping of the composition.
+- **Web page** (`app/web/page.tsx`): a deliberate holding page — "This page is under
+  construction" — while the builds are rebuilt for the portfolio. It keeps the `/web`
+  route in the nav (with a small *Soon* chip) so nothing dead-ends, is marked
+  `robots: noindex`, and offers WhatsApp + Work as the next step.
+- **Project covers**: `Project.localCover` takes priority over `cover`, so a supplied
+  image dropped into `public/work/` is used without touching the Drive ids.
 - **Connect doodle** (`components/contact-actions.tsx`): on hover or keyboard focus the
   Connect button, a hand-drawn wire unspools out of both sides of it, ink nodes pop in along
   the way, a lit segment travels the wire and a little spark draws itself at the far end.
